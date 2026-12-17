@@ -1,0 +1,28 @@
+{
+  "name": "rongyao-http-readonly",
+  "version": "1.3.4+local.20261217",
+  "files": {
+    "README.md": "4d473205c284427fdb855079af6fadc7ebad85dd955362cfc27694473da6f3d5",
+    "SKILL.md": "9cae78ab4ba245d2b3b23bbdd1f772fee57060bcabb3bcde1e83ea978e1ebfe6",
+    "references/fire-weekly-production.md": "6fd39770ab4bfec94f333d2ad3e3eeaddfe3ac0f193c865d0694a3bb332b01b5",
+    "references/legacy-feishu-qr.md": "06ec86e924079a7808e746ac85a7f1e02d3a0452fd30ddfb84ffef094e31df08",
+    "references/protocol.md": "c2f1a611a0284f135c6e26342cce6a9b70d29a086ca678609145dd483d5dc03f",
+    "scripts/http_core.py": "7e89dd23821c2621b9e3e38c1f2b3576a6afc75c2fd7907c2cc3373b6bbe4adf",
+    "scripts/http_transport.py": "688fa38ce1a28f0b01604293865f238bc4d1d89b5b659db9234b6517bf5f3a20",
+    "scripts/initialize_session.py": "1f4a50b0f21b994f17e2018b9fd25a65631691c5e590d8eb66f6a86487a9e96a",
+    "scripts/install.py": "c825814a028e2791cd1ee1e244f36ad9a96f42c0fce58ca308403e460c10bcae",
+    "scripts/market_export_cli.py": "7e3f11cb0e8855cab36d8beeab9cdd0cfdc17013e71bb09fc7ab90858a70e9c9",
+    "scripts/market_readonly.py": "84bc5ef73bce01ca4045df5f662fe26cf636770d5ef0326091088ebbfe1afce1",
+    "scripts/rongyao_http.py": "e4ef3ecf90f4f79ae5aba48342fd5cf5797107e99c0a8a7af83ed9eb723c9bbe",
+    "scripts/session_store.py": "eece3118f2f35adcdee7f884bd03bba9ad04c1ce0223ff6a8025fbc5430f6b28",
+    "scripts/session_vault.swift": "b6733676fd6892badc84d12b6eb7a8018ce244edc78271a1a2600bb5e90c484d",
+    "scripts/sms_login.py": "dad015d3e82809bcc00ad760b5f61a14106b93d2c005089bdbea91a4d0d619c9",
+    "scripts/sms_receiver.py": "3ffd92819aa09d7353fb074652d3767bbcbbf60a866c4c2aa525b7440ed8bca6",
+    "scripts/sms_worker.py": "761f6b5f006cf1852144d95e3e501b8b23099e07a39cac9c22ccf6caf05cc2cf",
+    "scripts/test_http.py": "fd314972cafb6b9b9ac817047fd1577e781f7bcafb5eec85ab9f2fbc3fc97598",
+    "scripts/test_session_store.py": "fab9b128fbf84678098ef0c3b83e914fe57f2b700798674b753d6115145b0a4d",
+    "scripts/test_sms.py": "458fd0847d2381a77356750830b6e1293d4be530d7cfa0efc16edad621b5ea17",
+    "scripts/weekly_page_parser.py": "3b6f72ab837a0626c088a26fbaa59aba5caf0772ccb4f7faf5bf5e93b6f1b271",
+    "scripts/weekly_query.py": "78609bf5f707abb0bda5c678063a4476bc3f798a2f310c6265089761ea8d5a1b"
+  }
+}

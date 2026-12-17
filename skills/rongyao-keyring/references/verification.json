@@ -1,0 +1,97 @@
+{
+  "checked_at": "2026-10-11T14:54:48.915275+08:00",
+  "credential_provider": "macos-keychain",
+  "keychain_import_readback_verified": true,
+  "standing_login_authorization": {
+    "granted_on": "2026-10-11",
+    "scope": "existing Rongyao account sign-in inside requested tasks",
+    "repeat_login_confirmation": false
+  },
+  "query": {
+    "authenticated": true,
+    "surface": "dedicated_chrome",
+    "auth_method": "existing_session",
+    "password_submitted": false,
+    "protected_page_config_verified": true,
+    "business_query_performed": false,
+    "account_identity_verified": false
+  },
+  "upload": {
+    "authenticated": true,
+    "surface": "codex_iab",
+    "entry": "http://adopenplatform.rongyao666.com/app/data/?_c=jrttList&_a=index&ac=toImgInfo&do=video",
+    "evidence": "live DOM: 新增视频, 视频类别, 所用AI, 创作类型, 需求人, 游戏, 角色, 第二设计师, Choose File disabled until category selection",
+    "file_selected": false,
+    "upload_performed": false,
+    "auth_method": "existing_session",
+    "account_identity_verified": false
+  },
+  "diagnostics": {
+    "iab_initial_read_timeouts": true,
+    "iab_recovered_by": "documented browser.tabs.get + domSnapshot, retaining original tab",
+    "dedicated_chrome_upload_entry": "network_error_page; does not describe IAB session",
+    "connector_tunnel": "previous turn returned 404; not repaired or revalidated here"
+  },
+  "limits": [
+    "Live session-expiry/password submission branch not exercised; existing sessions retained.",
+    "IAB Keychain secret-fill bridge unavailable; saved browser autofill may be used only if exposed by supported UI.",
+    "Protected entry access is verified; account identity not separately matched."
+  ],
+  "validation": {
+    "keyring_regressions_passed": 5,
+    "existing_video_regressions_passed": 10,
+    "skill_format_valid": true,
+    "portability_regressions_passed": 10,
+    "source_references_valid": true
+  },
+  "dedicated_chrome_upload_20261012": {
+    "normal_password_login_via_portal_verified": true,
+    "second_check_existing_session_without_password": true,
+    "real_upload_record_id": "124887",
+    "default_route": "rongyao-operations shortest path",
+    "standalone_auth_probe_required_for_normal_upload": false
+  },
+  "two_machine_reuse_check_20261023": {
+    "scope": "same source scripts and shared SKILL contract; device-local login state and historical evidence remain separate",
+    "keyring_script_inventory_identical": true,
+    "mini": {
+      "query": "original dedicated Chrome prepare with credential environment removed",
+      "query_authenticated": true,
+      "auth_method": "existing_session",
+      "password_submitted": false,
+      "upload_fields_authenticated": true,
+      "upload_cookies_persisted": true
+    },
+    "macbook": {
+      "query": "original HTTP query and native market probe",
+      "query_authenticated": true,
+      "upload_fields_authenticated": true,
+      "readonly_and_upload_cookies_persisted": true
+    },
+    "sms_sent": false,
+    "password_submitted": false,
+    "video_uploaded": false,
+    "cross_day_verified": false,
+    "ssh_cold_keychain_context_limitation": "MacBook native -25308 in plain SSH; original desktop-context restore already verified separately",
+    "core_source_changed": false
+  },
+  "persistent_session_20261023_macbook": {
+    "host": "yue-macbook",
+    "verified_at": "2026-10-23T15:06:40+08:00",
+    "readonly_version": "1.3.0",
+    "uploader_version": "1.1.1",
+    "query_stop_restore_cycles": 2,
+    "upload_fields_stop_restore_cycles": 2,
+    "readonly_protected_first_page": true,
+    "native_market_protected_entry": true,
+    "upload_protected_fields": true,
+    "sms_sent": false,
+    "password_submitted": false,
+    "video_submitted": false,
+    "cookies_persisted": "device_local_keychain",
+    "password_helper_unchanged": true,
+    "cross_day_verified": false,
+    "execution_context": "existing_logged_in_gui_user",
+    "ssh_cold_restore_limitation": "macOS native Keychain read in plain SSH returned -25308; current services reusable over SSH, desktop-context original commands restore successfully; no unlock or ACL changes."
+  }
+}

@@ -1,0 +1,528 @@
+{
+  "version": "2026.12.17-local",
+  "skills": [
+    "rongyao-dashboard-filter-finder",
+    "rongyao-data-stack",
+    "rongyao-http-readonly",
+    "rongyao-keyring",
+    "rongyao-material-analysis",
+    "rongyao-material-performance"
+  ],
+  "files": [
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/SKILL.md",
+      "bytes": 6039,
+      "sha256": "f7781ef90d1c32e90b98998971462e3ddc88e51fb066706e0b878e9b02578d2a"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/agents/openai.yaml",
+      "bytes": 360,
+      "sha256": "61ef3f64a9edf34f59115deb3ecfddf1cf5806685702f43a20e995389d0497e4"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/references/aggregate-queries.md",
+      "bytes": 6219,
+      "sha256": "086cff2e0d0df9d7e34bf298f4e6b5b24cef31361a65ea29b8189494f810e124"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/references/data-identification.md",
+      "bytes": 3033,
+      "sha256": "ed15302fa7726af329ec3fa5cc3d8a3b3ef2a3e70f68fe13778c5256ae55a808"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/references/export-and-filter-map.md",
+      "bytes": 7816,
+      "sha256": "9347c861a4e12b7792cee56b81531b02954b00876d56245ec125df92361ab8c1"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/references/fast-monthly-capture.md",
+      "bytes": 4482,
+      "sha256": "a3eebb4fee6e84f7962210ee10d9b78862426b6c3dcf519a66f091082c6d338f"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/references/high-cost-material-query.md",
+      "bytes": 2666,
+      "sha256": "a344ef7fb316565f75fcc080604f4465d05408d26a9f1d3396060a73abc05425"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/references/material-output-capture.md",
+      "bytes": 916,
+      "sha256": "7ce476a2975cad04ea62b7deee2f06707038bd54a3c07ed7860dd89dea158959"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/references/monthly-spend-capture.md",
+      "bytes": 921,
+      "sha256": "e828fbac4e82bdb4c1a4690e49d0311320c140ad5f0519b4aaee7b06f2a54cd4"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/references/output-contract.md",
+      "bytes": 2639,
+      "sha256": "6a85a3d4a92c8c650ff1a5689aad71543cf7cd67ecc72e208a76656546abcc54"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/scripts/build_export_contract.py",
+      "bytes": 4185,
+      "sha256": "7219879d7de7430765d0d43936fc14e7dc8784415c082f3f0eac37a6c87ee2ae"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/scripts/capture_material_output.py",
+      "bytes": 11487,
+      "sha256": "dd4e0c6cbb067f43569123c0c2f3a7c00c524ec2d6c2cfd1d389758070541fb8"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/scripts/capture_monthly_spend.py",
+      "bytes": 13620,
+      "sha256": "31c4e8783557e196822c30e5193d73920337f6d55c548c7de52f91be80c4eadf"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/scripts/capture_original_materials.py",
+      "bytes": 11634,
+      "sha256": "e692cb4085e25a1a4f59e05ab369200efcda9ac34a848fec3d7b7a6bd8b12e31"
+    },
+    {
+      "path": "skills/rongyao-dashboard-filter-finder/scripts/test_dashboard_capture.py",
+      "bytes": 5003,
+      "sha256": "29d5b9d9e1e04274703d8d3a10347553a05eb0ce4f31242abbfe7f1ece5dede2"
+    },
+    {
+      "path": "skills/rongyao-data-stack/SKILL.md",
+      "bytes": 8336,
+      "sha256": "20cc68376ff5a10344ff7afca9fd9f55f839e9a931e06ea839c8d38cc491a01c"
+    },
+    {
+      "path": "skills/rongyao-data-stack/START_HERE.md",
+      "bytes": 2772,
+      "sha256": "4be243d623c9c4dac016c58d518804814b9d1c1801166e8deb0a3c45459bb541"
+    },
+    {
+      "path": "skills/rongyao-data-stack/agents/openai.yaml",
+      "bytes": 274,
+      "sha256": "4b5bd7eabb6e5e2d1a94764f2e8dcde4c927e6363adfea529353e6b647c21ee0"
+    },
+    {
+      "path": "skills/rongyao-data-stack/references/bundle-files.json",
+      "bytes": 4721,
+      "sha256": "4e4cce0158db5e0b7ced525fa6dbdbce68edae7b47286dedcfe3b409035c33f0"
+    },
+    {
+      "path": "skills/rongyao-data-stack/references/capture-habits.md",
+      "bytes": 4628,
+      "sha256": "2322017a7fe2829fe441f9979ade3b5ae5514d6c5e7f05559f971e724989876a"
+    },
+    {
+      "path": "skills/rongyao-data-stack/references/chrome-session.md",
+      "bytes": 2014,
+      "sha256": "4d91cecf243cf661c7f6dfc4cb76268d794ed0eb7918a0de9ed588cdefe2ae80"
+    },
+    {
+      "path": "skills/rongyao-data-stack/references/codex-handoff.md",
+      "bytes": 7915,
+      "sha256": "fb5afad093fca1db460212fe0c0c723d2f8fd25b637f12933e84e6d1ab38c5d3"
+    },
+    {
+      "path": "skills/rongyao-data-stack/references/portability.md",
+      "bytes": 5837,
+      "sha256": "acaadb68ff2b5286cd857f547e00047f457b63fbfe8727a54efd14d84e8faae6"
+    },
+    {
+      "path": "skills/rongyao-data-stack/references/runtime-and-validation.md",
+      "bytes": 4600,
+      "sha256": "1b1f783a2a33b94ed0dac6061f10308dc00f45a942d0a3e6e7922683c9135789"
+    },
+    {
+      "path": "skills/rongyao-data-stack/references/video-chatgpt.md",
+      "bytes": 6758,
+      "sha256": "62d5819041a616103ebf0bd7dbca423f172ec1893d2cf61854510a2f9a0dfd6f"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/active_chrome_bridge.mjs",
+      "bytes": 41185,
+      "sha256": "9e816e4bf1cde564cec085f4cff90d4a7de3cc66f3c7388147f8d7e6c2b8ec1d"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/active_session_cli.py",
+      "bytes": 14294,
+      "sha256": "5867b119638533a4331bdb666b9b94fff2797e6ce845a09d126957594bab9349"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/backend_export_cli.py",
+      "bytes": 26437,
+      "sha256": "9d44353b72d70f2689b0e33b23a9c1358f1ad7eab4cebeb1233152da97612caa"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/fast_video.py",
+      "bytes": 11110,
+      "sha256": "b2b63d83d02ca3d3b9d5e9f1593b963fe8d36f87c1fbdfb86552edf42c0c7aeb"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/install_bundle.py",
+      "bytes": 6820,
+      "sha256": "2525b5a34e998e9d0a02de2ccf6c39c3c43ae8aac301ad461ce959dfd7a5342b"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/live_regression.py",
+      "bytes": 1967,
+      "sha256": "5f67d1a35f9e526e09f54d89cd669b5f969c7e4930d90e090df0c696e5b3e22c"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/package_bundle.py",
+      "bytes": 7833,
+      "sha256": "9a9747d678a59f6234b286db4d20b714f6a59651d3fe0b83f784fb7913cddca5"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/preflight.py",
+      "bytes": 17625,
+      "sha256": "fa1af78bf20276f7aea9f16268fd02209d5e3a5723fbec077cefaa1afe698f52"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/readonly_capture.py",
+      "bytes": 30573,
+      "sha256": "18780dac70c8ef20b71b45dbc87d6b3a82b45ffec47d3159654f25c0f0c3fa58"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/static_reference_check.py",
+      "bytes": 8305,
+      "sha256": "34c956560c2c29ecaf307292eb3ba5ac614d917af88c19cac206356e4d8a7ee7"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/test_fast_video.py",
+      "bytes": 6347,
+      "sha256": "c67abe3b924fa922fd286293e00ab002f525fe25a47e56fc28c51c3904f8686e"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/test_login_window.mjs",
+      "bytes": 6181,
+      "sha256": "45800652ff7ea01ddc6e6686f1026eac7578c0c7dcac346485843e3ed3d2514e"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/test_portability.py",
+      "bytes": 9574,
+      "sha256": "6c1120e68d5dcb6422b6e4119b1ebea4db98dba45c5cd722f55054786eb6ba03"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/test_readonly_capture.py",
+      "bytes": 7599,
+      "sha256": "b6848d4eab82c105475ad8a65f9bd207376d7e81609691b3d1dc7e8ead8a9d74"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/test_session_boundaries.py",
+      "bytes": 6872,
+      "sha256": "ad5be23b73bb0d57cb76bd1ef99d8100399599557aa4e5db072b2e89016c4e39"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/test_static_reference_check.py",
+      "bytes": 7182,
+      "sha256": "71ff50a0fc1c4d7eb08c9f7831a9e56cbd870dcfd5337c4bf22fbd877e7981b4"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/validate_local.py",
+      "bytes": 1844,
+      "sha256": "9d885ea759edf0669fc625f520faabde71d41f7819cb8f10e9c594cd4baba5e5"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/video_bridge.mjs",
+      "bytes": 7304,
+      "sha256": "265073b08939bf81c601f6aa2872b9398bb0804cedfeb4d0ff79db2c3824f38e"
+    },
+    {
+      "path": "skills/rongyao-data-stack/scripts/video_mcp.py",
+      "bytes": 6846,
+      "sha256": "a81364e335f22cbeab80a4b522f621a5791985875507cf398775cce480ac51b0"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/README.md",
+      "bytes": 4006,
+      "sha256": "4d473205c284427fdb855079af6fadc7ebad85dd955362cfc27694473da6f3d5"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/SKILL.md",
+      "bytes": 8731,
+      "sha256": "9cae78ab4ba245d2b3b23bbdd1f772fee57060bcabb3bcde1e83ea978e1ebfe6"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/manifest.json",
+      "bytes": 2272,
+      "sha256": "617d294e5efae20dce10a3a9c07f421de651dee7273307f4f300625459086be5"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/references/fire-weekly-production.md",
+      "bytes": 3674,
+      "sha256": "6fd39770ab4bfec94f333d2ad3e3eeaddfe3ac0f193c865d0694a3bb332b01b5"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/references/legacy-feishu-qr.md",
+      "bytes": 2749,
+      "sha256": "06ec86e924079a7808e746ac85a7f1e02d3a0452fd30ddfb84ffef094e31df08"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/references/protocol.md",
+      "bytes": 2037,
+      "sha256": "c2f1a611a0284f135c6e26342cce6a9b70d29a086ca678609145dd483d5dc03f"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/http_core.py",
+      "bytes": 9715,
+      "sha256": "7e89dd23821c2621b9e3e38c1f2b3576a6afc75c2fd7907c2cc3373b6bbe4adf"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/http_transport.py",
+      "bytes": 4401,
+      "sha256": "688fa38ce1a28f0b01604293865f238bc4d1d89b5b659db9234b6517bf5f3a20"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/initialize_session.py",
+      "bytes": 2951,
+      "sha256": "1f4a50b0f21b994f17e2018b9fd25a65631691c5e590d8eb66f6a86487a9e96a"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/install.py",
+      "bytes": 1198,
+      "sha256": "c825814a028e2791cd1ee1e244f36ad9a96f42c0fce58ca308403e460c10bcae"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/market_export_cli.py",
+      "bytes": 3269,
+      "sha256": "7e3f11cb0e8855cab36d8beeab9cdd0cfdc17013e71bb09fc7ab90858a70e9c9"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/market_readonly.py",
+      "bytes": 12153,
+      "sha256": "84bc5ef73bce01ca4045df5f662fe26cf636770d5ef0326091088ebbfe1afce1"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/rongyao_http.py",
+      "bytes": 8409,
+      "sha256": "e4ef3ecf90f4f79ae5aba48342fd5cf5797107e99c0a8a7af83ed9eb723c9bbe"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/session_store.py",
+      "bytes": 12564,
+      "sha256": "eece3118f2f35adcdee7f884bd03bba9ad04c1ce0223ff6a8025fbc5430f6b28"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/session_vault.swift",
+      "bytes": 3740,
+      "sha256": "b6733676fd6892badc84d12b6eb7a8018ce244edc78271a1a2600bb5e90c484d"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/sms_login.py",
+      "bytes": 4312,
+      "sha256": "dad015d3e82809bcc00ad760b5f61a14106b93d2c005089bdbea91a4d0d619c9"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/sms_receiver.py",
+      "bytes": 2876,
+      "sha256": "3ffd92819aa09d7353fb074652d3767bbcbbf60a866c4c2aa525b7440ed8bca6"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/sms_worker.py",
+      "bytes": 6791,
+      "sha256": "761f6b5f006cf1852144d95e3e501b8b23099e07a39cac9c22ccf6caf05cc2cf"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/test_http.py",
+      "bytes": 2057,
+      "sha256": "fd314972cafb6b9b9ac817047fd1577e781f7bcafb5eec85ab9f2fbc3fc97598"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/test_session_store.py",
+      "bytes": 9633,
+      "sha256": "fab9b128fbf84678098ef0c3b83e914fe57f2b700798674b753d6115145b0a4d"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/test_sms.py",
+      "bytes": 2123,
+      "sha256": "458fd0847d2381a77356750830b6e1293d4be530d7cfa0efc16edad621b5ea17"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/weekly_page_parser.py",
+      "bytes": 3297,
+      "sha256": "3b6f72ab837a0626c088a26fbaa59aba5caf0772ccb4f7faf5bf5e93b6f1b271"
+    },
+    {
+      "path": "skills/rongyao-http-readonly/scripts/weekly_query.py",
+      "bytes": 5591,
+      "sha256": "78609bf5f707abb0bda5c678063a4476bc3f798a2f310c6265089761ea8d5a1b"
+    },
+    {
+      "path": "skills/rongyao-keyring/SKILL.md",
+      "bytes": 12733,
+      "sha256": "fbca0d18f1df160454957087ee378c8f0e009df61d65a75445209e5de727614c"
+    },
+    {
+      "path": "skills/rongyao-keyring/agents/openai.yaml",
+      "bytes": 406,
+      "sha256": "36a7aca331b54b152ee41692037c4c89e3d853b74a39aa108fb13db3b8f31e20"
+    },
+    {
+      "path": "skills/rongyao-keyring/references/verification.json",
+      "bytes": 4176,
+      "sha256": "f22056af278ff72a401adb8d3450a9615fa8ae0b3e0f45fbc1862097e785a4b0"
+    },
+    {
+      "path": "skills/rongyao-keyring/scripts/ai_probe.mjs",
+      "bytes": 8095,
+      "sha256": "048448b27cd089da9b114b4a3a01fe2a6c475e24e34fc9a0eb9fe2aa10198099"
+    },
+    {
+      "path": "skills/rongyao-keyring/scripts/keychain.swift",
+      "bytes": 6856,
+      "sha256": "61ee07967b880d39fe05c60c7af57f1a36581def8c3b62de3dd754dec76f4f20"
+    },
+    {
+      "path": "skills/rongyao-keyring/scripts/keyring.py",
+      "bytes": 3259,
+      "sha256": "d006ea2a75325792d73562415c7eb03b08221073a6055e07c553ab7638c6028a"
+    },
+    {
+      "path": "skills/rongyao-keyring/scripts/test_keyring.py",
+      "bytes": 3314,
+      "sha256": "7c9791e2668d9baf1194fc2113f35dce25ff14b836767657413ae5f92adf7dff"
+    },
+    {
+      "path": "skills/rongyao-keyring/scripts/test_upload_login.mjs",
+      "bytes": 6560,
+      "sha256": "1cc3ca5bab4f3560d3eec5014fb8ae2c03be7627f16e32bb583d36d5150447ae"
+    },
+    {
+      "path": "skills/rongyao-keyring/scripts/upload_probe.mjs",
+      "bytes": 7321,
+      "sha256": "261a5cfac4f2644becd1b26072748de7848a52ab342a3853470fb2bfaeb28c4a"
+    },
+    {
+      "path": "skills/rongyao-keyring/scripts/worker.py",
+      "bytes": 2447,
+      "sha256": "40eb249c047bc340d43a45cb357b74e7f7bf18141fd13ffe837e06bdf211427c"
+    },
+    {
+      "path": "skills/rongyao-material-analysis/SKILL.md",
+      "bytes": 3173,
+      "sha256": "09c57943fca842f69a2d33b8080308444821753718652ce336ea177977097c0a"
+    },
+    {
+      "path": "skills/rongyao-material-analysis/agents/openai.yaml",
+      "bytes": 294,
+      "sha256": "cac4f406933ed1396343a0552954360ae8ace99af3182008acf84d12018fed5b"
+    },
+    {
+      "path": "skills/rongyao-material-analysis/references/evidence-boundaries.md",
+      "bytes": 2809,
+      "sha256": "f32eef8397817ea281438820744f9800dc6a4b0d4e01b157d1f2d4f42e3461e0"
+    },
+    {
+      "path": "skills/rongyao-material-analysis/references/examples.md",
+      "bytes": 7541,
+      "sha256": "96f6ab1a330012a3ec9006a368be772dafc126d4bb61506909204132ca72e739"
+    },
+    {
+      "path": "skills/rongyao-material-analysis/references/judging-rules.md",
+      "bytes": 2784,
+      "sha256": "ce3c3e9cde7f92c79d8db19cccd2026300f77cc263306205ac5c3fbd03560db1"
+    },
+    {
+      "path": "skills/rongyao-material-analysis/references/language-style.md",
+      "bytes": 380,
+      "sha256": "033362aa3ac665634f222f3f41e748bda3d474f7d98f765af9a67ce5561d6759"
+    },
+    {
+      "path": "skills/rongyao-material-analysis/references/material-taxonomy.md",
+      "bytes": 2289,
+      "sha256": "45cbffdd70fee395505f2062e0cab211a63da03315daf4ade378b507b81cf0fa"
+    },
+    {
+      "path": "skills/rongyao-material-analysis/references/metrics-glossary.md",
+      "bytes": 3173,
+      "sha256": "e3c5b47d57bdf9ef66231eef80c91ba3c1f1eb90d964a3627c0a61a579e9f6f7"
+    },
+    {
+      "path": "skills/rongyao-material-analysis/references/project-context.md",
+      "bytes": 1585,
+      "sha256": "1baa9761a98a21c3e5a6e2dddfb33ff6c1deaee8555dec7d301148507dc7cef5"
+    },
+    {
+      "path": "skills/rongyao-material-analysis/references/report-logic.md",
+      "bytes": 2951,
+      "sha256": "26feb6f0d0f3d50a7c904e67b60d022a7dd1efd8454bd303174f82792df95179"
+    },
+    {
+      "path": "skills/rongyao-material-analysis/references/status-report.md",
+      "bytes": 816,
+      "sha256": "5e525501a73fe2408a98f37e91dea779ecfc8eb0d267e7807bc85f2bd909c7a1"
+    },
+    {
+      "path": "skills/rongyao-material-analysis/references/weekly-report-formula.md",
+      "bytes": 1017,
+      "sha256": "89ac661f3fff99a872d4787ff32716264108a981b647e8de44f403185db72b15"
+    },
+    {
+      "path": "skills/rongyao-material-performance/SKILL.md",
+      "bytes": 1229,
+      "sha256": "3b2662d115d1455a82792b2d8996732dd9b8025610b7d21009672a7effe10458"
+    },
+    {
+      "path": "skills/rongyao-material-performance/agents/openai.yaml",
+      "bytes": 316,
+      "sha256": "a724606a224a77076c699ef2b5b26904cfdcefd55b69109676ccf5289aa37af1"
+    },
+    {
+      "path": "skills/rongyao-material-performance/references/active-chrome-session.md",
+      "bytes": 3543,
+      "sha256": "064e1a0e7afc3f03032af757df8c34ab72e3a8bed58912dfe72197f25638e479"
+    },
+    {
+      "path": "skills/rongyao-material-performance/references/judgment-contract.md",
+      "bytes": 1978,
+      "sha256": "f9de50d06e6ada2a7e5b89b9dbb51348ed59a361f5d05f6324a238c2840d748c"
+    },
+    {
+      "path": "skills/rongyao-material-performance/references/normalization-rules.json",
+      "bytes": 2257,
+      "sha256": "e6d4416f2f0359ad9d19b10b5438d0dcad1ddc04a0f7fd433f1b18f426a57099"
+    },
+    {
+      "path": "skills/rongyao-material-performance/references/performance-analysis.md",
+      "bytes": 2317,
+      "sha256": "e15c84964fef6c849569fd31f297af412352aa9594ffd65832674b7dda1cec47"
+    },
+    {
+      "path": "skills/rongyao-material-performance/references/query-contract.md",
+      "bytes": 3362,
+      "sha256": "920442ce090313b1cb713bfa86421bd397f63d5d5bdb0b0452f816216a0e4708"
+    },
+    {
+      "path": "skills/rongyao-material-performance/scripts/evidence_contract.py",
+      "bytes": 4119,
+      "sha256": "4b9fb9dd67d45fb2b010ae12b84cbc3c83ba81b60b83914eea4f7abd4a337e89"
+    },
+    {
+      "path": "skills/rongyao-material-performance/scripts/material_performance.py",
+      "bytes": 67419,
+      "sha256": "3ee5c48e2452c36881008432d21670f85a0969b3cdcf3b6fed10de6c82ade783"
+    },
+    {
+      "path": "skills/rongyao-material-performance/scripts/test_capture_habits.py",
+      "bytes": 7304,
+      "sha256": "9509c33010f6e7a0c5ebcf37ff64b927aa2ddacca422b7d8ae0962c0aa6c2c8b"
+    },
+    {
+      "path": "skills/rongyao-material-performance/scripts/test_material_performance.py",
+      "bytes": 20840,
+      "sha256": "e81155426f3efc27311bed9e620ab0fc7b6b6f14c7259e9fc772ded67f3f87cb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2462,
+      "sha256": "a416070cc68b38ffd1e60f1afa6349c89e6b8dfaca7ca6e5e97a456e11f12915"
+    },
+    {
+      "path": "START_HERE_FOR_CODEX.md",
+      "bytes": 1222,
+      "sha256": "23fab0c428a1dcec1640e3f8e46f8a2837f0a99b1feb6b562dc71cbc7b04e54a"
+    },
+    {
+      "path": "install.py",
+      "bytes": 1131,
+      "sha256": "f5681108e3b62bcc605a71c502a0180bc409a7944482338c52b2dca62d01cd24"
+    }
+  ]
+}
