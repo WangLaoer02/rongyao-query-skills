@@ -1,26 +1,37 @@
-"""Offline install. Never overwrite an existing skill."""
+"""Offline installation. Preserve existing skill directories and links."""
 from pathlib import Path
-import hashlib,json,sys,shutil
-root=Path(__file__).resolve().parent
-manifest=json.loads((root/'manifest.json').read_text())
-files={item['path']:item['sha256'] for item in manifest['files']}
-for name,digest in files.items():
-    path=root/name
-    if path.is_symlink() or hashlib.sha256(path.read_bytes()).hexdigest()!=digest:
-        sys.exit('Checksum mismatch: '+name)
-print('Verified',len(files),'files')
-if sys.argv[1:]==['--check']: sys.exit(0)
-if sys.argv[1:]: sys.exit('Usage: python3 install.py [--check]')
-dest=Path.home()/'.codex/skills'
-for skill in manifest['skills']:
-    target=dest/skill
-    if target.exists() or target.is_symlink():
-        sys.exit('Existing skill, compare before updating: '+str(target))
-for skill in manifest['skills']:
-    (dest/skill).mkdir(parents=True)
-for name in files:
-    if name.startswith('skills/'):
-        target=dest/Path(name).relative_to('skills')
+import hashlib, json, shutil, sys
+
+MAC_ONLY = {'rongyao-keyring', 'rongyao-http-readonly'}
+
+def install(root, dest, windows, check=False):
+    manifest=json.loads((root/'manifest.json').read_text(encoding='utf-8'))
+    names=[s for s in manifest['skills'] if not (windows and s in MAC_ONLY)]
+    selected=[]
+    for item in manifest['files']:
+        rel=Path(item['path'])
+        path=root/rel
+        if not path.resolve().is_relative_to(root) or path.is_symlink() or hashlib.sha256(path.read_bytes()).hexdigest()!=item['sha256']:
+            sys.exit('Checksum mismatch: '+str(rel)+' (use GitHub ZIP or clone with core.autocrlf=false)')
+        if rel.parts[0]=='skills' and rel.parts[1] in names:
+            selected.append(rel.relative_to('skills'))
+    print('Verified',len(manifest['files']),'files. Selected:',', '.join(names))
+    if check:
+        return
+    conflicts=[str(dest/n) for n in names if (dest/n).exists() or (dest/n).is_symlink()]
+    if conflicts:
+        sys.exit('Existing skills, compare before updating: '+', '.join(conflicts))
+    for name in names:
+        (dest/name).mkdir(parents=True)
+    for rel in selected:
+        target=dest/rel
         target.parent.mkdir(parents=True,exist_ok=True)
-        shutil.copy2(root/name,target)
-print('Installed',len(manifest['skills']),'skills')
+        shutil.copy2(root/'skills'/rel,target)
+    print('Installed',len(names),'skills in',dest)
+
+if __name__=='__main__':
+    if sys.version_info < (3,10):
+        sys.exit('Python 3.10+ required')
+    if sys.argv[1:] not in ([],['--check']):
+        sys.exit('Usage: python install.py [--check]')
+    install(Path(__file__).resolve().parent,Path.home()/'.codex/skills',sys.platform=='win32',bool(sys.argv[1:]))

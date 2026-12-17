@@ -83,7 +83,7 @@ def resolve_weekly_report_cli(
     active_helper = ACTIVE_SESSION_CLI if active is None else active
     bundled_helper = BUNDLED_BACKEND_CLI if bundled is None else bundled
     http_helper = home_dir / '.codex/skills/rongyao-http-readonly/scripts/market_export_cli.py'
-    if http_helper.is_file():
+    if sys.platform != "win32" and http_helper.is_file():
         return http_helper
     if active_helper.is_file():
         return active_helper

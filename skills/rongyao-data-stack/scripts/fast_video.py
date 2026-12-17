@@ -15,6 +15,11 @@ import urllib.parse
 import urllib.request
 import uuid
 
+if sys.platform == "win32":
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
+
 import active_session_cli as session
 import readonly_capture as capture
 
@@ -38,11 +43,14 @@ def bridge(command, url=None):
     if url: args.append(url)
     env=os.environ.copy()
     if (KEYRING_STATE/'disabled').exists():raise RuntimeError('ACCESS_REVOKED')
-    if LOGIN.exists() and not (KEYRING_STATE/'provider.json').exists() and not (env.get('RONGYAO_USERNAME') and env.get('RONGYAO_PASSWORD')):
+    if sys.platform == 'win32':
+        for key in ('RONGYAO_USERNAME', 'RONGYAO_PASSWORD'):
+            env.pop(key, None)
+    elif LOGIN.exists() and not (KEYRING_STATE/'provider.json').exists() and not (env.get('RONGYAO_USERNAME') and env.get('RONGYAO_PASSWORD')):
         if os.name!='nt' and LOGIN.stat().st_mode & 0o077:raise RuntimeError('LOGIN_FILE_PERMISSIONS: chmod 600 required')
-        stored=json.loads(LOGIN.read_text())
+        stored=json.loads(LOGIN.read_text(encoding='utf-8'))
         env['RONGYAO_USERNAME']=stored['username'];env['RONGYAO_PASSWORD']=stored['password']
-    p=subprocess.run(args,capture_output=True,text=True,timeout=70,env=env)
+    p=subprocess.run(args,capture_output=True,text=True,encoding='utf-8',timeout=70,env=env)
     try:r=json.loads(p.stdout)
     except ValueError:raise RuntimeError('VIDEO_BRIDGE_FAILED') from None
     if not r.get('ok'):raise RuntimeError(r.get('status','VIDEO_BRIDGE_FAILED'))
@@ -50,7 +58,7 @@ def bridge(command, url=None):
 
 def prepare():
     if (KEYRING_STATE/'disabled').exists():raise RuntimeError('ACCESS_REVOKED')
-    if (KEYRING_STATE/'provider.json').exists() and not (os.environ.get('RONGYAO_USERNAME') and os.environ.get('RONGYAO_PASSWORD')):
+    if sys.platform != 'win32' and (KEYRING_STATE/'provider.json').exists() and not (os.environ.get('RONGYAO_USERNAME') and os.environ.get('RONGYAO_PASSWORD')):
         if not KEYRING_HELPER.is_file():raise RuntimeError('KEYRING_HELPER_MISSING')
         result=subprocess.run([str(KEYRING_HELPER),'ensure-query'],capture_output=True,text=True,timeout=90)
         try:r=json.loads(result.stdout)
@@ -61,6 +69,8 @@ def prepare():
     return bridge('prepare')
 
 def configure_login():
+    if sys.platform == 'win32':
+        raise RuntimeError('Windows: use active_session_cli.py backend-login in Chrome')
     if (KEYRING_STATE/'provider.json').exists():raise RuntimeError('KEYCHAIN_PRIMARY: update the fixed Keychain item; do not create a divergent login file')
     if not sys.stdin.isatty():raise RuntimeError('Run configure-login yourself in a terminal; do not send credentials in chat')
     username=input('荣耀用户名（只保存本机）: ').strip()
@@ -102,7 +112,7 @@ def search(date_range, material_range, gid, keyword='', limit=20, refresh=False)
     key=hashlib.sha256(json.dumps(request,sort_keys=True).encode()).hexdigest()
     cp=CACHE/'queries'/f'{key}.json'
     hit=not refresh and cp.exists() and time.time()-cp.stat().st_mtime<1800
-    if hit: result=json.loads(cp.read_text())
+    if hit: result=json.loads(cp.read_text(encoding='utf-8'))
     else:
         prepare()
         response=capture.run_batch([request],transport='active',concurrency=1,retries=0)
@@ -122,7 +132,7 @@ def get_item(identifier):
     if len(identifier)!=24 or any(c not in '0123456789abcdef' for c in identifier):raise ValueError('INVALID_MATERIAL_ID')
     p=CACHE/'materials'/f'{identifier}.json'
     if not p.exists():raise ValueError('MATERIAL_NOT_FOUND: search first')
-    return json.loads(p.read_text())
+    return json.loads(p.read_text(encoding='utf-8'))
 
 def resolve(identifier):
     item=get_item(identifier)
@@ -163,10 +173,10 @@ def frames(identifier, count=8):
     item=get_item(identifier)
     folder=CACHE/'media'/identifier;folder.mkdir(parents=True,exist_ok=True,mode=0o700)
     media=folder/'video.mp4';meta=folder/'source.json'
-    if media.exists() and meta.exists():source=json.loads(meta.read_text())
+    if media.exists() and meta.exists():source=json.loads(meta.read_text(encoding='utf-8'))
     else:
         source=resolve(identifier);download(source['video_url'],media);save(meta,source)
-    probe=subprocess.run([binary('ffprobe'),'-v','error','-show_format','-show_streams','-of','json',str(media)],capture_output=True,text=True,timeout=30)
+    probe=subprocess.run([binary('ffprobe'),'-v','error','-show_format','-show_streams','-of','json',str(media)],capture_output=True,text=True,encoding='utf-8',timeout=30)
     if probe.returncode:raise RuntimeError('VIDEO_DECODE_FAILED')
     info=json.loads(probe.stdout);duration=float(info['format']['duration'])
     video_stream=next((s for s in info['streams'] if s.get('codec_type')=='video'),None)

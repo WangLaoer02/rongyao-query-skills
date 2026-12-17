@@ -3,6 +3,10 @@ name: rongyao-dashboard-filter-finder
 description: "荣耀新素材2.0统一入口：按项目、双日期和筛选查询或导出数据，并按需分析火影/忍界大战素材消耗、ROI、角色与方向。导出与分析共用同一抓取流程；rongyao-material-performance保留为兼容名称。当用户提出与本技能能力相符的请求时使用。"
 ---
 
+## Windows 原生环境
+
+Windows 默认通过 rongyao-data-stack/scripts/active_session_cli.py 复用专用 Chrome。首次登录或会话过期时用该脚本的 backend-login 命令，在可见窗口本人登录。跳过下文 macOS 钥匙串、短信和 HTTP 专用步骤。普通查询保留显式 CLI 配置优先级。分类 117 的 HTTP 分页在 Windows 未提供，不能以首页代替。已提交的查询不自动重放。
+
 # 荣耀新素材2.0：查询、导出与分析
 
 本Skill是统一入口。`rongyao-material-performance`是同一套流程的兼容名称和分析脚本所在目录，不独立维护查询、认证或导出规则。既有脚本路径保留，避免破坏调用方。

@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.17-local",
+  "version": "2026.12.17-win.1",
   "skills": [
     "rongyao-dashboard-filter-finder",
     "rongyao-data-stack",
@@ -10,9 +10,34 @@
   ],
   "files": [
     {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4299,
+      "sha256": "1d919b1ae2f5303a2468b9d563c8c54341d8eea2ae910b48cde261bd39ee1633"
+    },
+    {
+      "path": "START_HERE_FOR_CODEX.md",
+      "bytes": 1371,
+      "sha256": "117428bfe4dd8261c76cf8ce0dd6e2f81aa2d23c7f8bfad5d18fa62dcc87944a"
+    },
+    {
+      "path": "install.ps1",
+      "bytes": 1404,
+      "sha256": "e503edc1f0ca2590ef7acea9a2c1b12a334d326b5608a4246b407267d13b6fb6"
+    },
+    {
+      "path": "install.py",
+      "bytes": 1740,
+      "sha256": "04c42d46258470c3ffd67f50362a925c4496ae6875faea5f25caed5b096ad52a"
+    },
+    {
       "path": "skills/rongyao-dashboard-filter-finder/SKILL.md",
-      "bytes": 6039,
-      "sha256": "f7781ef90d1c32e90b98998971462e3ddc88e51fb066706e0b878e9b02578d2a"
+      "bytes": 6475,
+      "sha256": "48c95aa8dd5686e1a51036471cae4e93de6722730aa9f7abe53efb281185c65e"
     },
     {
       "path": "skills/rongyao-dashboard-filter-finder/agents/openai.yaml",
@@ -86,8 +111,8 @@
     },
     {
       "path": "skills/rongyao-data-stack/SKILL.md",
-      "bytes": 8336,
-      "sha256": "20cc68376ff5a10344ff7afca9fd9f55f839e9a931e06ea839c8d38cc491a01c"
+      "bytes": 8772,
+      "sha256": "d7d074cf6fb67d7427bbebff2d670ce575e9a85a4eacafc888dbdcbdcc73b4f0"
     },
     {
       "path": "skills/rongyao-data-stack/START_HERE.md",
@@ -151,8 +176,8 @@
     },
     {
       "path": "skills/rongyao-data-stack/scripts/fast_video.py",
-      "bytes": 11110,
-      "sha256": "b2b63d83d02ca3d3b9d5e9f1593b963fe8d36f87c1fbdfb86552edf42c0c7aeb"
+      "bytes": 11648,
+      "sha256": "84520aa7ae60945a34505905820494fac898a3f42bf84d2ff12bd7f9ef0ae33f"
     },
     {
       "path": "skills/rongyao-data-stack/scripts/install_bundle.py",
@@ -396,8 +421,8 @@
     },
     {
       "path": "skills/rongyao-material-analysis/SKILL.md",
-      "bytes": 3173,
-      "sha256": "09c57943fca842f69a2d33b8080308444821753718652ce336ea177977097c0a"
+      "bytes": 3609,
+      "sha256": "a299a15dd18c29d78442b36927b59ef7e74e9f00ec1383c090c6d7a651bdbe8e"
     },
     {
       "path": "skills/rongyao-material-analysis/agents/openai.yaml",
@@ -456,8 +481,8 @@
     },
     {
       "path": "skills/rongyao-material-performance/SKILL.md",
-      "bytes": 1229,
-      "sha256": "3b2662d115d1455a82792b2d8996732dd9b8025610b7d21009672a7effe10458"
+      "bytes": 1665,
+      "sha256": "276c7ef0bf0999961a223ef751af01a7b4e8a819e79ac91ae48c649e74dec931"
     },
     {
       "path": "skills/rongyao-material-performance/agents/openai.yaml",
@@ -496,8 +521,8 @@
     },
     {
       "path": "skills/rongyao-material-performance/scripts/material_performance.py",
-      "bytes": 67419,
-      "sha256": "3ee5c48e2452c36881008432d21670f85a0969b3cdcf3b6fed10de6c82ade783"
+      "bytes": 67447,
+      "sha256": "154d03c51885291e46cfbba61f73d400c3bf32823a03c6d9b12fe966f817f807"
     },
     {
       "path": "skills/rongyao-material-performance/scripts/test_capture_habits.py",
@@ -506,23 +531,13 @@
     },
     {
       "path": "skills/rongyao-material-performance/scripts/test_material_performance.py",
-      "bytes": 20840,
-      "sha256": "e81155426f3efc27311bed9e620ab0fc7b6b6f14c7259e9fc772ded67f3f87cb"
+      "bytes": 21180,
+      "sha256": "f8663c02c9154ad30228a5120df17a4449fb77227f53ca0230580ed7be722480"
     },
     {
-      "path": "README.md",
-      "bytes": 2462,
-      "sha256": "a416070cc68b38ffd1e60f1afa6349c89e6b8dfaca7ca6e5e97a456e11f12915"
-    },
-    {
-      "path": "START_HERE_FOR_CODEX.md",
-      "bytes": 1222,
-      "sha256": "23fab0c428a1dcec1640e3f8e46f8a2837f0a99b1feb6b562dc71cbc7b04e54a"
-    },
-    {
-      "path": "install.py",
-      "bytes": 1131,
-      "sha256": "f5681108e3b62bcc605a71c502a0180bc409a7944482338c52b2dca62d01cd24"
+      "path": "windows_check.py",
+      "bytes": 1198,
+      "sha256": "2c3c2b6bd003ccc793597e24cbe3586fad4fa034ec8a44dc0628d0995e6f047e"
     }
   ]
 }

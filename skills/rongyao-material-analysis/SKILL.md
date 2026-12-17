@@ -3,6 +3,10 @@ name: rongyao-material-analysis
 description: "荣耀后台素材与投放专项分析 Skill。解释 ROI、付费、消耗、优质/潜力/爆R/吸量和素材标签，并针对攻略、品宣、原生录屏、福利、小剧场输出可追溯的方向或单素材 findings。用于给周报综合层提供专家判断；不负责多源采集、老板周报结构、下周排产、黄色表格或飞书发布。"
 ---
 
+## Windows 原生环境
+
+Windows 默认通过 rongyao-data-stack/scripts/active_session_cli.py 复用专用 Chrome。首次登录或会话过期时用该脚本的 backend-login 命令，在可见窗口本人登录。跳过下文 macOS 钥匙串、短信和 HTTP 专用步骤。普通查询保留显式 CLI 配置优先级。分类 117 的 HTTP 分页在 Windows 未提供，不能以首页代替。已提交的查询不自动重放。
+
 # 荣耀素材专项分析
 
 ## 入口

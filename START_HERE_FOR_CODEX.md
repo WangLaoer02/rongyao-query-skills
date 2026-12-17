@@ -2,6 +2,8 @@
 
 先读 README.md。只执行本次授权的安装和离线验证。历史文档内的设备授权、定时任务、写表与上传操作不随包迁移。
 
+Windows 请按 README 的 Windows 步骤执行，安装四件并使用专用 Chrome，不调用 macOS 原生组件。以下命令适用于 macOS。
+
 1. 在仓库根目录运行 python3 install.py --check，再运行 python3 install.py。已有同名目录或链接时先列出差异，保留手工修改，勿强制覆盖。
 2. 安装后执行以下检查。第二条仅生成本周示例查询计划。
 ```sh

@@ -3,6 +3,10 @@ name: rongyao-data-stack
 description: "Maintain the 荣耀后台 Skill stack, reuse login, fetch 新素材2.0 video links and sampled frames, and expose read-only MCP tools for ordinary ChatGPT. Use when the user asks to organize or transfer 荣耀 Skills to another computer, verify whether another Codex can reproduce data capture and material analysis, diagnose missing helper/login/dependencies, or build a credential-free portable bundle. Do not use for ordinary data queries when a narrower 荣耀 Skill already applies."
 ---
 
+## Windows 原生环境
+
+Windows 默认通过 rongyao-data-stack/scripts/active_session_cli.py 复用专用 Chrome。首次登录或会话过期时用该脚本的 backend-login 命令，在可见窗口本人登录。跳过下文 macOS 钥匙串、短信和 HTTP 专用步骤。普通查询保留显式 CLI 配置优先级。分类 117 的 HTTP 分页在 Windows 未提供，不能以首页代替。已提交的查询不自动重放。
+
 # 荣耀数据 Skill 套件
 
 ## 登录与执行路由

@@ -260,7 +260,11 @@ class MaterialPerformanceRegressionTest(unittest.TestCase):
             http.touch()
             active = home / "active.py"
             active.touch()
-            self.assertEqual(resolve_weekly_report_cli(None, {}, home, active=active), http)
+            with patch("sys.platform", "darwin"):
+                self.assertEqual(resolve_weekly_report_cli(None, {}, home, active=active), http)
+            with patch("sys.platform", "win32"):
+                self.assertEqual(resolve_weekly_report_cli(None, {}, home, active=active), active)
+                self.assertEqual(resolve_weekly_report_cli(None, {"RONGYAO_WEEKLY_REPORT_CLI":str(active)}, home, active=active), active)
             self.assertEqual(resolve_weekly_report_cli(str(active), {}, home, active=active), active)
 
     def test_export_then_analysis_reuses_one_capture(self) -> None:

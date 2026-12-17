@@ -1,19 +1,53 @@
 # 荣耀新素材 2.0 查询套件
 
-2026-12-17 · 本机 Codex 生效版本快照 · 仅供授权设备私有迁移
+2026-12-17 · Windows 兼容更新 1 · 私有仓库
 
-## 在另一台电脑安装
+| 能力 | Windows 10 / 11 原生 | macOS |
+|---|---|---|
+| 本地 CSV 分析、筛选规则 | 支持 | 支持 |
+| 普通素材导出、跨项目、编号查询 | 专用 Chrome，目标机待验 | 普通火影导出默认 HTTP，扩展查询走 Chrome |
+| 视频检索和抽帧 | Chrome，抽帧需 FFmpeg | Chrome，抽帧需 FFmpeg |
+| HTTP 分类 117 分页、钥匙串和短信 | 未移植 | 保留原有能力 |
 
-在已登录对应 GitHub 账号的电脑下载仓库 ZIP 并解压，或运行以下命令。进入包含 README 的目录后，也可以直接让 Codex 读取 START_HERE_FOR_CODEX.md。
+仓库保留六个 Skill。Windows 默认安装前四个，跳过 macOS 专用的 HTTP 和钥匙串模块。安装不会覆盖现有目录或链接。若提示冲突，请先让 Codex 比对本机版本并保留手工改动。默认目录为用户主目录下的 `.codex/skills`。
 
-```sh
-gh repo clone WangLaoer02/rongyao-query-skills
-cd rongyao-query-skills
-python3 install.py --check
-python3 install.py
+## Windows 快速安装
+
+使用有仓库读取权限的 GitHub 账号。准备 Git、Python 3.10+。实时查询另需 Google Chrome 和 Node.js 22+。在 PowerShell 中运行以下命令。Git 首次访问私有仓库时按提示登录。
+
+```powershell
+git clone https://github.com/WangLaoer02/rongyao-query-skills.git
+if ($LASTEXITCODE -ne 0) { throw 'Clone failed' }
+Set-Location .\rongyao-query-skills
+.\install.ps1
 ```
 
-使用 Python 3.10+，默认安装至 ~/.codex/skills。发现任一同名目录或链接会在复制前停止。已有安装请先比对本机修改，保留原链接和认证方式。完成后新开 Codex 对话。
+也可以登录 GitHub 后下载 ZIP，解压并进入含 install.ps1 的目录。仅检查用 `.\install.ps1 -Check`。脚本受限时可直接运行以下 Python 命令，不需要调整系统执行策略。
+
+```powershell
+py -3 -X utf8 install.py --check
+py -3 -X utf8 windows_check.py
+py -3 -X utf8 install.py
+```
+
+安装后新开 Codex 对话。首次需要实时查询时，在仓库目录运行 `.\install.ps1 -Login`，在专用 Chrome 窗口本人登录。也可执行以下等价命令。
+
+```powershell
+py -3 -X utf8 "$HOME\.codex\skills\rongyao-data-stack\scripts\active_session_cli.py" backend-login
+```
+
+Chrome 不在默认目录时可设置 RONGYAO_CHROME_BIN，Node 路径可用 NODE_BIN 指定。已有 RONGYAO_WEEKLY_REPORT_CLI 或显式 --cli-path 会优先于平台默认值，请确认配置与 Windows 兼容。
+
+## macOS 安装
+
+```sh
+git clone https://github.com/WangLaoer02/rongyao-query-skills.git && cd rongyao-query-skills
+python3 install.py --check && python3 install.py
+```
+
+## 验证范围
+
+Windows 适配经过 macOS 离线测试和模拟 Windows 安装分支检查。尚未在 Windows 真机验证 PowerShell、实际后台登录、导出与抽帧。预检通过只表示相关本地检查成功。安装后可让 Codex 读取 START_HERE_FOR_CODEX.md 核验。
 
 ## 按任务选择入口
 
@@ -30,6 +64,6 @@ python3 install.py
 
 ## 版本与范围
 
-核心套件清单为 0.2.0-rc.4，含截至 20261029 的维护标记。钥匙包取自当前生效的 WF20261212.3。HTTP 以 1.3.4 为基础，原清单中 SKILL.md、references/fire-weekly-production.md、scripts/weekly_query.py 与本机内容有差异，采用当前文件，周报文档仅保留查询相关内容。根 manifest.json 记录迁移副本哈希。此快照没有与上游最新发布做比对。
+核心套件清单为 0.2.0-rc.4，含截至 20261029 的维护标记。钥匙包取自当前生效的 WF20261212.3。HTTP 以 1.3.4 为基础，原清单中 SKILL.md、references/fire-weekly-production.md、scripts/weekly_query.py 与本机内容有差异，采用当前文件，周报参考仍含分类和部分原表说明。根 manifest.json 记录迁移副本哈希。此快照没有与上游最新发布做比对。
 
 内置旧打包器仅处理核心四件和可选钥匙包，迁移六件请下载完整仓库。未迁移密码、Cookie、钥匙串、浏览器配置或导出数据。保留内部协议、业务规则与通用认证辅助代码，仓库应保持私有。历史授权和验收记录不授予新设备访问权。安装不自动登录、发送短信、注册 MCP 或修改后台。
